@@ -1,0 +1,8 @@
+{
+  "name": "VayuGuard AI",
+  "description": "Hyperlocal air quality monitoring, pollutant breakdown, exposure & lung dose calculator, personalized Gemini health advisories, and interactive Q&A.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
